@@ -1,0 +1,149 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #eae6dc;
+    color: #222;
+    font-family: Georgia, serif;
+}
+
+/* NEWSPAPER HEADER */
+
+header {
+    text-align: center;
+    padding: 20px;
+    border-bottom: 4px double black;
+}
+
+header p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+header h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    margin: 10px 0;
+    letter-spacing: -2px;
+}
+
+
+
+nav {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 2px solid black;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 12px;
+}
+
+
+
+main {
+    width: 75%;         /* Decreased from 85% to give wider side margins */
+    max-width: 1000px;   /* Decreased from 1100px for a comfortable reading column */
+    margin: 30px auto;  /* 'auto' centers it and creates equal left/right margins */
+}
+
+
+/* ARTICLE TITLE */
+
+.title {
+    font-size: 55px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.author {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 2px;
+    border-bottom: 2px solid black;
+    padding-bottom: 15px;
+}
+
+/* TWO COLUMNS */
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.columns section:first-child {
+    border-right: 1px solid black;
+    padding-right: 25px;
+}
+
+.columns h3 {
+    font-size: 20px;
+    border-bottom: 1px solid black;
+    padding-bottom: 8px;
+}
+
+.columns p {
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 3px double black;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    main {
+        width: 90%;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+    }
+
+    .columns section:first-child {
+        border-right: none;
+        border-bottom: 1px solid black;
+        padding-right: 0;
+        padding-bottom: 20px;
+    }
+
+    .title {
+    font-size: 55px;
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+}
+hr {
+    border: none;
+    border-top: 3px double black;
+    margin: 20px 0;
+}
+
+    nav a {
+        margin: 0 8px;
+        font-size: 10px;
+    }
+
+}
+
+#quote {
+  font-size: 1.15em;
+  margin-left: 100px;   
+  margin-right: 100px; 
+}
+
+
